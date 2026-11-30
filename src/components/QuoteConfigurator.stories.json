@@ -1,0 +1,293 @@
+{
+  "name": "Ticketac quote configurator",
+  "component": "./QuoteConfigurator#default",
+  "canvas": {
+    "layout": "flow"
+  },
+  "sections": [
+    {
+      "title": null,
+      "tab": "Tarifs",
+      "controls": [
+        {
+          "prop": "prices.uxUiDesign",
+          "control": "text",
+          "label": "UX/UI Design",
+          "default": "12750"
+        },
+        {
+          "prop": "prices.ticketacInterviews",
+          "control": "text",
+          "label": "Interviews clients Ticketac",
+          "default": "12750"
+        },
+        {
+          "prop": "prices.internalWorkshopParticipation",
+          "control": "text",
+          "label": "Participation ateliers internes",
+          "default": "2500"
+        }
+      ]
+    },
+    {
+      "title": "Autres tarifs",
+      "tab": "Tarifs",
+      "collapsible": true,
+      "controls": [
+        {
+          "prop": "prices.internalWorkshopFacilitation",
+          "control": "text",
+          "label": "Animation ateliers internes",
+          "default": "5500"
+        },
+        {
+          "prop": "prices.competitorInterviews",
+          "control": "text",
+          "label": "Interviews clients concurrents",
+          "default": "12000"
+        },
+        {
+          "prop": "prices.premiumPositioning",
+          "control": "text",
+          "label": "Étude du positionnement Premium",
+          "default": "20000"
+        },
+        {
+          "prop": "prices.conceptUserTesting",
+          "control": "text",
+          "label": "Tests utilisateurs de concepts",
+          "default": "5000"
+        }
+      ]
+    },
+    {
+      "title": "Essentiel",
+      "tab": "Packs",
+      "collapsible": true,
+      "controls": [
+        {
+          "prop": "packages.A.ticketacInterviews",
+          "control": "switch",
+          "label": "Interviews clients Ticketac",
+          "default": true,
+          "visibleWhen": {
+            "prop": "mandatory.ticketacInterviews",
+            "equals": false
+          }
+        },
+        {
+          "prop": "packages.A.internalWorkshopParticipation",
+          "control": "switch",
+          "label": "Participation ateliers internes",
+          "default": true
+        },
+        {
+          "prop": "packages.A.internalWorkshopFacilitation",
+          "control": "switch",
+          "label": "Animation ateliers internes",
+          "default": false
+        },
+        {
+          "prop": "packages.A.competitorInterviews",
+          "control": "switch",
+          "label": "Interviews clients concurrents",
+          "default": false
+        },
+        {
+          "prop": "packages.A.premiumPositioning",
+          "control": "switch",
+          "label": "Étude du positionnement Premium",
+          "default": false
+        },
+        {
+          "prop": "packages.A.conceptUserTesting",
+          "control": "switch",
+          "label": "Tests utilisateurs de concepts",
+          "default": false
+        }
+      ]
+    },
+    {
+      "title": "Renforcé",
+      "tab": "Packs",
+      "collapsible": true,
+      "controls": [
+        {
+          "prop": "packages.B.ticketacInterviews",
+          "control": "switch",
+          "label": "Interviews clients Ticketac",
+          "default": true,
+          "visibleWhen": {
+            "prop": "mandatory.ticketacInterviews",
+            "equals": false
+          }
+        },
+        {
+          "prop": "packages.B.internalWorkshopParticipation",
+          "control": "switch",
+          "label": "Participation ateliers internes",
+          "default": false
+        },
+        {
+          "prop": "packages.B.internalWorkshopFacilitation",
+          "control": "switch",
+          "label": "Animation ateliers internes",
+          "default": true
+        },
+        {
+          "prop": "packages.B.competitorInterviews",
+          "control": "switch",
+          "label": "Interviews clients concurrents",
+          "default": true
+        },
+        {
+          "prop": "packages.B.premiumPositioning",
+          "control": "switch",
+          "label": "Étude du positionnement Premium",
+          "default": false
+        },
+        {
+          "prop": "packages.B.conceptUserTesting",
+          "control": "switch",
+          "label": "Tests utilisateurs de concepts",
+          "default": false
+        }
+      ]
+    },
+    {
+      "title": "Certitude complète",
+      "tab": "Packs",
+      "collapsible": true,
+      "controls": [
+        {
+          "prop": "packages.C.ticketacInterviews",
+          "control": "switch",
+          "label": "Interviews clients Ticketac",
+          "default": true,
+          "visibleWhen": {
+            "prop": "mandatory.ticketacInterviews",
+            "equals": false
+          }
+        },
+        {
+          "prop": "packages.C.internalWorkshopParticipation",
+          "control": "switch",
+          "label": "Participation ateliers internes",
+          "default": true
+        },
+        {
+          "prop": "packages.C.internalWorkshopFacilitation",
+          "control": "switch",
+          "label": "Animation ateliers internes",
+          "default": true
+        },
+        {
+          "prop": "packages.C.competitorInterviews",
+          "control": "switch",
+          "label": "Interviews clients concurrents",
+          "default": true
+        },
+        {
+          "prop": "packages.C.premiumPositioning",
+          "control": "switch",
+          "label": "Étude du positionnement Premium",
+          "default": true
+        },
+        {
+          "prop": "packages.C.conceptUserTesting",
+          "control": "switch",
+          "label": "Tests utilisateurs de concepts",
+          "default": true
+        }
+      ]
+    },
+    {
+      "title": "Prestations obligatoires",
+      "tab": "Obligatoire",
+      "collapsible": true,
+      "controls": [
+        {
+          "prop": "mandatory.ticketacInterviews",
+          "control": "switch",
+          "label": "Interviews clients Ticketac",
+          "default": true
+        },
+        {
+          "prop": "mandatory.internalWorkshopParticipation",
+          "control": "switch",
+          "label": "Participation ateliers internes",
+          "default": false
+        },
+        {
+          "prop": "mandatory.internalWorkshopFacilitation",
+          "control": "switch",
+          "label": "Animation ateliers internes",
+          "default": false
+        },
+        {
+          "prop": "mandatory.competitorInterviews",
+          "control": "switch",
+          "label": "Interviews clients concurrents",
+          "default": false
+        },
+        {
+          "prop": "mandatory.premiumPositioning",
+          "control": "switch",
+          "label": "Étude du positionnement Premium",
+          "default": false
+        },
+        {
+          "prop": "mandatory.conceptUserTesting",
+          "control": "switch",
+          "label": "Tests utilisateurs de concepts",
+          "default": false
+        }
+      ]
+    }
+  ],
+  "values": {
+    "prices": {
+      "uxUiDesign": "12750",
+      "ticketacInterviews": "12750",
+      "internalWorkshopParticipation": "2500",
+      "internalWorkshopFacilitation": "5500",
+      "competitorInterviews": "12000",
+      "premiumPositioning": "20000",
+      "conceptUserTesting": "5000"
+    },
+    "packages": {
+      "A": {
+        "ticketacInterviews": true,
+        "internalWorkshopParticipation": true,
+        "internalWorkshopFacilitation": false,
+        "competitorInterviews": false,
+        "premiumPositioning": false,
+        "conceptUserTesting": false
+      },
+      "B": {
+        "ticketacInterviews": true,
+        "internalWorkshopParticipation": false,
+        "internalWorkshopFacilitation": true,
+        "competitorInterviews": true,
+        "premiumPositioning": false,
+        "conceptUserTesting": false
+      },
+      "C": {
+        "ticketacInterviews": true,
+        "internalWorkshopParticipation": true,
+        "internalWorkshopFacilitation": true,
+        "competitorInterviews": true,
+        "premiumPositioning": true,
+        "conceptUserTesting": true
+      }
+    },
+    "mandatory": {
+      "ticketacInterviews": true,
+      "internalWorkshopParticipation": false,
+      "internalWorkshopFacilitation": false,
+      "competitorInterviews": false,
+      "premiumPositioning": false,
+      "conceptUserTesting": false
+    }
+  }
+}
